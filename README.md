@@ -23,8 +23,7 @@ All external API calls are handled **server-side** to ensure security and clean 
 
 ## Installation & Setup
 
-1. Clone this repository:
-git clone <YOUR_REPOSITORY_URL>
+
 Install dependencies:
 npm install
 Start the server:
